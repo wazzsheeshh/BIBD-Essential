@@ -1,0 +1,36 @@
+{
+	"format_version": 2,
+	"header": {
+		"name": "BIBD Essential",
+		"description": "BIBD Essential by §aWazzy El Cago§r\nPack Include:\n- Aesthetic:\n - Red Iron Golem Flowers\n - Colorful Enchanting Table Particles\n - Splash Bottle o' Enchanting\n - Accurate Scaffolding\n - Golden Crown\n- Aesthetic / More Zombies:\n - Alex Zombies\n - Steve Zombies\n - Kai Zombies\n - Sunny Zombies\n- Terrain:\n - Circular Log Tops\n - Clearer Water\n - Golden Savanna\n - Fancy Sunflowers\n - Shorter Tall Grass\n - Smoother Oak Log\n- Terrain / Lower and Full Sides:\n - Full Grass Sides\n - Full Snowy Grass Sides\n - Full Mycelium Sides\n - Full Dirt Path Sides\n - Full Podzol Sides\n- Variation:\n - Variated Dirt\n - Variated Grass\n - Variated Moss\n - Variated End Stone\n - Variated Red Mushroom Blocks\n - Variated Villagers\n- Utility:\n - Fully Aged Crop Marker\n - Ore Borders\n - Fully Aged Amethyst Cluster Marker\n - Different Stems\n - Hunger Preview\n - Music Disc Redstone Level Preview\n - Mine Progress Bar\n - Sticky Piston Sides\n - Directional Observers\n - Clean Redstone Dust\n - Directional Hoppers\n - Unlit Redstone Ore\n - Visible Tripwires\n - Brewing Guide\n - Compass Lodestone\n- Unobtrusive:\n - Lower Shield\n - Lower Fire\n - Borderless Glass\n - Borderless Stained Glass\n - Unobtrusive Snow\n - Borderless Tinted Glass\n - Translucent Pumpkin Overlay\n - Translucent Spyglass Overlay\n - No Vignette\n- 3D:\n - 3D Mace\n- GUI:\n - Dark UI\n - Numbered Hotbar\n - Hotbar-Style Inventory Slot Highlight\n - Bedrock Edition Title\n - Rainbow Experience Bar\n - Clearer Wither Hearts\n - Translucent Tooltips\n - Quick Crafting\n - Chat Tweaks\n - Trading Helper\n - No How To Play\n- GUI / Fonts:\n - Smooth Font\n- GUI / Hunger Bars:\n - Beef Hunger Bar\n- GUI / Armor Bars:\n - Netherite Armor Bar\n- GUI / Hotbar Selector:\n - Cyan Hotbar Selector\n- GUI / Menu Panoramas:\n - Sunset Valley Panorama\n- Fun:\n - Beeralis\n- World of Color / Enchantment Glints:\n - Yellow Enchantment Glint\n- Fixes and Consistency:\n - Smoker Bottom Fix\n - Cloak Fix\n- GUI / Hearts:\n - Cyan Hearts\n\nCombinations:\n - extras/dirt/golden_savanna_full_grass_sides\n - extras/gui/dark_numbered_hotbar\n - extras/hunger_preview/beef_hunger_preview",
+		"uuid": "46d00875-a932-427a-86e0-b326fb713019",
+		"version": [
+			1,
+			2,
+			1
+		],
+		"min_engine_version": [
+			1,
+			21,
+			100
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "310a09b9-6282-4df8-ab33-6080ed0a92d3",
+			"version": [
+				1,
+				2,
+				1
+			]
+		}
+	],
+	"metadata": {
+		"authors": [
+			"Wazzy El Caggo",
+			"Bedrock Tweaks",
+			"Bedrock Tweaks Community"
+		]
+	}
+}
